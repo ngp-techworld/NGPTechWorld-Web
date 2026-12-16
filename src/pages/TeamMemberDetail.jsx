@@ -120,7 +120,7 @@ export default function TeamMemberDetail() {
             )}
           </div>
           <span className="ngp-avatar__badge" aria-hidden="true">
-            <img src="/assets/ngp-mark-white.png" alt="" width="436" height="476" />
+            <img src="/assets/ngp-mark-white-2026.png" alt="" width="436" height="476" />
           </span>
         </div>
         <div>

@@ -12,7 +12,7 @@ export default function Footer() {
     <footer className="mt-5 border-t border-[var(--border)]" style={{ background: 'rgba(0,0,0,.22)' }}>
       <div data-grid3 className="mx-auto grid max-w-site gap-[30px] px-[26px] pb-[30px] pt-[46px]" style={{ gridTemplateColumns: '1.4fr 1fr 1fr' }}>
         <div>
-          <img src="/assets/ngp-logo-white.png" alt="NGP TechWorld" className="mb-3.5 h-[38px] w-auto" />
+          <img src="/assets/ngp-logo-white-2026.png" alt="NGP TechWorld" className="mb-3.5 h-[38px] w-auto" />
           <p className="max-w-[280px] text-[14px] leading-[1.7] text-faint">{t.footTagline}</p>
         </div>
         <div>

@@ -21,7 +21,7 @@ export default function ProjectCover({ project, height = 190, statusLabel, round
         style={{ background: 'repeating-linear-gradient(45deg,transparent 0 12px,rgba(0,0,0,.1) 12px 24px)' }}
       />
       <img
-        src="/assets/ngp-mark-white.png"
+        src="/assets/ngp-mark-white-2026.png"
         alt=""
         width="436"
         height="476"

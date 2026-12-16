@@ -103,7 +103,7 @@ export default function Home() {
             corner, where source order has no bearing on where it lands — the copy stays on top
             via z-index, not ordering. */}
         <div className="ngp-hero-visual ngp-globe-in z-0">
-          <LogoNova className="h-full w-full" />
+          <LogoNova className="h-full w-full" effects={false} />
         </div>
       </section>
 

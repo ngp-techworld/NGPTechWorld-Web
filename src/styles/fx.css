@@ -499,11 +499,11 @@
   filter: drop-shadow(0 0 16px rgba(150, 120, 190, .45)) drop-shadow(0 0 40px rgba(107, 78, 142, .25));
 }
 .ngp-logoswap__mark {
-  width: 34%;
+  width: 56%;
   animation: ngpSwapMark 9s cubic-bezier(.65, 0, .35, 1) infinite;
 }
 .ngp-logoswap__full {
-  width: 62%;
+  width: 80%;
   animation: ngpSwapFull 9s cubic-bezier(.65, 0, .35, 1) infinite;
 }
 

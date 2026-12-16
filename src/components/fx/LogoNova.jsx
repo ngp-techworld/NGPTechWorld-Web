@@ -46,11 +46,12 @@ const ORBITS = [
   { rx: 0.47, ry: 0.21, tilt: 0.28, speed: 0.34, size: 1.9, trail: 34, phase: 4.2 },
 ]
 
-export default function LogoNova({ className = '' }) {
+export default function LogoNova({ className = '', effects = true }) {
   const wrapRef = useRef(null)
   const canvasRef = useRef(null)
 
   useEffect(() => {
+    if (!effects) return
     const wrap = wrapRef.current
     const canvas = canvasRef.current
     if (!wrap || !canvas) return
@@ -277,17 +278,17 @@ export default function LogoNova({ className = '' }) {
       ro.disconnect()
       io.disconnect()
     }
-  }, [])
+  }, [effects])
 
   return (
     <div ref={wrapRef} className={'relative ' + className} aria-hidden="true">
-      <canvas ref={canvasRef} className="pointer-events-none absolute inset-0 block h-full w-full" />
+      {effects && <canvas ref={canvasRef} className="pointer-events-none absolute inset-0 block h-full w-full" />}
 
       {/* Core bloom, so the meteors and pulses appear to leave a light source rather than an
           outline. */}
       <div
         className="pointer-events-none absolute inset-0"
-        style={{ background: 'radial-gradient(circle at 50% 50%, rgba(160,128,205,.3), rgba(107,78,142,.1) 34%, transparent 62%)' }}
+        style={{ background: 'radial-gradient(circle at 50% 50%, rgba(160,128,205,.34), rgba(107,78,142,.12) 40%, transparent 72%)' }}
       />
 
       {/* The logo itself: the mark and the full lock-up crossfading on one shared cycle. Both are
@@ -295,14 +296,14 @@ export default function LogoNova({ className = '' }) {
       <div className="ngp-logoswap">
         <img
           className="ngp-logoswap__mark"
-          src="/assets/ngp-mark-white.png"
+          src="/assets/ngp-mark-white-2026.png"
           alt=""
           width="436"
           height="476"
         />
         <img
           className="ngp-logoswap__full"
-          src="/assets/ngp-logo-white.png"
+          src="/assets/ngp-logo-white-2026.png"
           alt=""
           width="1582"
           height="539"

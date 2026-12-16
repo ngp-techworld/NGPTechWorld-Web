@@ -32,7 +32,7 @@ export default function Navbar() {
     <nav className="sticky top-0 z-50 border-b border-[var(--border)]" style={{ backdropFilter: 'blur(16px)', background: 'rgba(26,15,38,.78)' }}>
       <div className="mx-auto flex max-w-site items-center gap-4 px-[18px] py-3.5 sm:gap-5 sm:px-[26px]">
         <Link to="/" className="flex items-center" onClick={() => setOpen(false)}>
-          <img src="/assets/ngp-logo-white.png" alt="NGP TechWorld" className="h-[30px] w-auto sm:h-[34px]" />
+          <img src="/assets/ngp-logo-white-2026.png" alt="NGP TechWorld" className="h-[30px] w-auto sm:h-[34px]" />
         </Link>
         <div data-navlinks className="mx-auto flex items-center gap-6">
           {links.map(([to, label]) => (
